@@ -60,6 +60,6 @@ A wheel alignment is not a lengthy process as it needs not more than an hour und
 
 However, if you sincerely pay attention to the benefits of a wheel alignment, you can notice that it is better to opt for such a service as it pays you back enough in terms of finance by saving on a number of repairs and safety by providing a smooth ride.
 
-If you need any type of Volvo service or repair, Service My Car provides you free pickup and delivery plus full car servicing at the nearest [Volvo garage Dubai](https://servicemycar.com/uae/volvo-repair-dubai) service center. 
+If you need any type of Volvo service or repair, Service My Car provides you free pickup and delivery plus full car servicing at the nearest [Volvo repair dubai](https://servicemycar.com/uae/volvo-repair-dubai) service center. 
 
 You possess the right to call for a wheel alignment during the car maintenance. Although, Service My Car is always ready to serve you for all of your automotive needs. You can make use of car service package or ask for a quotation for a car repair on the Service My Car app or website.

@@ -1,4 +1,3 @@
-
 A vehicle’s needs vary, as each one of them equips with distinctive technology. However, a car needs to be serviced once a year, or after travelling 10,000 or 12,000 KM without the required tune-up.
 
 The distinction between a tune-up and a car service is hazy, though. But if you put the consideration of the vehicle in perspective, you can understand it. A tune-up, to put it simply, entails some additional and crucial services for a vehicle.
@@ -53,7 +52,7 @@ Just head towards Service My Car for an expert’s opinion when you notice a war
 ### Appearance of unusual noises
 
 Not all noises are bad, but some of them could indicate that your car is acting strangely.However, if you hear a noise while driving, the situation might be serious.
-![](https://lh5.googleusercontent.com/wNWFORkcLHT5RrqqkGMxM6BewfSCi6LnDaXgTgH-W4KtreQX8OIZyAFvYRpxh5oJLzQhCtICWTZaLT-BGhu5i0zVcrVD0_JrEam0zMoQIMlSCTiDTsVr9RRj0-CPbES32E9QVZ5dt3WeOAIFE8Ce2S-BUYVYDfaqS7ht8BpGiv8ImkEVxNp6eSZaUxH0lA)
+
 While your car may make grinding noises when there is a lack of fluid, the noises like pounding appear when there is a loose part.
 
 To keep everything moving and functioning properly, there are many moving parts. If your car isn't serviced, any of these broken or loose parts may result in noises, which will grow louder and worse.

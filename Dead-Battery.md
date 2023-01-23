@@ -54,7 +54,7 @@ If the car starts, you have to remove the jump start cable. This also requires y
 
 In case you find the process a bit technical, you can avail the service of Service My Car to jump start your car.
 
-Take advantage of the best dodge service and repair with Service My Car. If you need any type of dodge services like dodge oil change , dodge recovery, or dodge engine repair look no further than Service My Car. Service My Car also has free pick and delivery services as they they will pickup your dodge and service at their best [dodge service center](https://servicemycar.com/uae/dodge-service-dubai) and deliver at to your doorstep.
+If you own a dodge car and need of dodge services or repair like dodge engine repair, dodge oil change then there’s no better option than Service My Car. Service My Car also has free pick and delivery services as they will pickup your car and service at their best [dodge service center](https://servicemycar.com/uae/dodge-service-dubai) and deliver it back to your doorstep.
 
 However, jump start is a remedy to dead battery for once in a while. If you are dealing with dead battery every now and then, your car might need a car battery replacement soon.
 

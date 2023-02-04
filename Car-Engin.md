@@ -47,6 +47,8 @@ Your engine may have locked up if the battery is working properly, you can turn 
 
 Since engine combustion chamber works on mixture of air and fuel only. They could all suddenly stop moving if there is too much water present, a condition known as hydro lock. How quickly you were moving when it happened has a big impact on the amount of damage that follows.
 
+In case you own a rolls royce car, and you are looking a rolls royce engine repair then we would like to recommend Service My Car to get the best engine repair for your rolls royce car in the town. ServiceMyCar not only provide rolls royce engine repair but also provide [rolls royce service](https://servicemycar.com/uae/rolls-royce-repair-dubai), repair, battery replacement and maintenance services.
+
 Sometimes, hydro locked keep the cylinders and other parts safe from being damaged, however they can easily be fixed. However, it mostly depends on the engine RPMs. At high RPMs, an engine is a candidate of severe damage while it may receive some sort of grant at low RPMs.
 
 ### Your car’s engine is vapour locked.
@@ -54,7 +56,5 @@ Sometimes, hydro locked keep the cylinders and other parts safe from being damag
 The engine in your car could be experiencing vapour lock, similar to hydro lock. Vapour lock happens when the liquid inside the fuel system gets too hot and turns into a gas that your engine wasn't designed to handle.
 
 If the engine in your car becomes vapour locked, it may sputter before losing power. Similar to hydro locks, vapour locks also hurt the engine.
-
-In case you own an rolls royce car, and you are looking an rolls royce oil change then we would like to recommend Service My Car to get the best oil change for your rolls royce car in the town. ServiceMyCar not only provide rolls royce oil change but also provide [rolls royce service](https://servicemycar.com/uae/rolls-royce-repair-dubai), repair, engine repair, battery replacement and maintenance services.
 
 Whether it is engine seizure or lock up, both may initiate severe damages. However, you might needs experts help to revive your car’s engine. Service My Car offers you expert services for a complex repair such as engine seizure or lock up. You just need to book a car service or order a car repair quote on our website or app anytime.
